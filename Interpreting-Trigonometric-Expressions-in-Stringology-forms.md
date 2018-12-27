@@ -3,7 +3,7 @@ From the definition of Geometrifying trigonometry we know as in previous post th
 # Combinatorial properties of Geometrifying trigonometry
 
 Following these definitions if we interpret Sin(Θ) and Cos(Θ) then look picture below here
-
+![interpreting Trigonometric Expressions in GT Strings](https://qph.fs.quoracdn.net/main-qimg-f847e7969c4207ed7d0f5c653b05010b.webp)
 Here HP means Hypotenuse is projected on Perpendicular which is H.P(dot is omited sometimes for convenience in wriing,HP means H.P)
 
 HB means H.B
