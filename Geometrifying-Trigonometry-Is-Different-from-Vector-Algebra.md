@@ -2,6 +2,8 @@ Refer
 # Geometrifying Trigonometry is Different From Vector Algebra
 Sanjoy Nath(c)
 Algebraic Structure of Geometrifying Trigonometry
+REFER
+https://geometrifyingtrigonometry.quora.com/The-Forgotten-Line-Segments-in-Trigonometry
 
 We have defined Several operations of Geometrifying Trigonometry which looks similar to that of Vector Algebra but the definitions of Equality , Definitions of Summations , Definitions of Toe Tips are all very much different and too much rigid in case of Geometrifying Trigonometry.
 
