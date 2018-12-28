@@ -6,6 +6,9 @@ GEOMETRIFYING TRIGONOMETRY IS ALGEBRA OVER LOCKED SET(FOR TRIGONOMETRY 2D IT IS 
 # Algebraic Structure of Geometrifying Trigonometry
 Before starting the Precised Definition of Geometrifying Trigonometry
 
+
+
+![Parse_tree_for_GeometrifyingTrigonometry_GTString_SanjoyNath(C)](https://qph.fs.quoracdn.net/main-qimg-a38dc6fedcc64f49e1822dd5e56736ea)
 While working on the more precised definition of Pivoting action of * operation for Geometrifying Trigonometry we have seen that ∞ (Pivoting with Aligning With Scale To Fit ) done between second HEP Arrangement(Locked Set) on superimposing with First HEP arrangement(Locked Set) need some more specific understanding. We have seen that there are 7 possible configurations can occur due to multiple usages of / and \ operation on second HEP arrangement(Locked Set) Is Sin(Θ) x Cos(Θ) equal Cos(Θ) x Sin(Θ) when interpreted or drawn geometrically?
 
 Every multiplication in Trigonometric expression convertsinto * operation when it comes to Geometrifying Trigonometry Domain. Geometrifying Trigonometry precisely says we can replace * operation with any of these 7 operations ∞ , ∞/ , ∞/\ , ∞/\/ , ∞\,∞\/,∞\/\ and after writing several conditions through Autocad programming Simulations
