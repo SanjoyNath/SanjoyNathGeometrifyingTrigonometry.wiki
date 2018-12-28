@@ -13,7 +13,8 @@ Before starting the Precised Definition of Geometrifying Trigonometry
 
 ![Visualizing the 3 dimensional Locked Set of Geometrifying Trigonometry](https://qph.fs.quoracdn.net/main-qimg-c098779784299dec72f2d3a32189e685.webp)
 While working on the more precised definition of Pivoting action of * operation for Geometrifying Trigonometry we have seen that ∞ (Pivoting with Aligning With Scale To Fit ) done between second HEP Arrangement(Locked Set) on superimposing with First HEP arrangement(Locked Set) need some more specific understanding. We have seen that there are 7 possible configurations can occur due to multiple usages of / and \ operation on second HEP arrangement(Locked Set) Is Sin(Θ) x Cos(Θ) equal Cos(Θ) x Sin(Θ) when interpreted or drawn geometrically?
-
+Another Example where the Division is also shown
+![QUERY_STRING_PREPERATIONS_FROM_GIVEN_TRIGONOMETRIC_EXPRESSIONS_GEOMETRIFYING_TRIGONOMETRY_SANJOY_NATH(C)](https://qph.fs.quoracdn.net/main-qimg-a754e51dfa1d015762d31cd25b743d5e)
 Every multiplication in Trigonometric expression convertsinto * operation when it comes to Geometrifying Trigonometry Domain. Geometrifying Trigonometry precisely says we can replace * operation with any of these 7 operations ∞ , ∞/ , ∞/\ , ∞/\/ , ∞\,∞\/,∞\/\ and after writing several conditions through Autocad programming Simulations
 ![The operations * in Geometrifying Trigonometry SanjoyNath(C)](https://qph.fs.quoracdn.net/main-qimg-1e6d4273c1244e31148b96189b2b95ac.webp)
 we have found that Sanjoy Nath(c) Conjecture that ∞ is independent , ∞/ has same effect as ∞\/\ , ∞\ has same effect as ∞/\/ And ∞/\ has same effect as ∞\/ So ultimately if we categorize the output configurations then we see there are 4 types of unique symmetric cases generated due to 7 different types of orientations or flips this gives insight that we can proceed with only these four conditions of * operation
