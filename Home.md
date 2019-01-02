@@ -63,7 +63,10 @@ DRAG of HEP Locked Arrangement [[[we are working to define this more precisely]]
 
 τ (ALT 231) TORQUE or ROTATE (Free Rotation of the whole Locked Set independent of * operation) [[[We will define these more precisely here after some more workouts]]]
 
-■ (alt 254) FREE SCALING IS DEFINED ON FREE LOCKED SET AS SCALAR ALGEBRAIC MULTIPLICATION ON WHOLE TRIGONOMETRIC EXPRESSION THAT DEFINES SOME LINE SEGMENTS mapping.in -&nbspThis website is for sale! -&nbspMapping Resources and Information. THIS CASE WHOLE LOCKED SET(ARRANGEMENT) SCALES PROPORTIONATELY ALONG ALL DIMENSIONS
+■ (alt 254) FREE SCALING IS DEFINED ON FREE LOCKED SET AS SCALAR ALGEBRAIC MULTIPLICATION ON WHOLE TRIGONOMETRIC EXPRESSION THAT DEFINES SOME LINE SEGMENTS MAPPING.
+
+
+ THIS CASE WHOLE LOCKED SET(ARRANGEMENT) SCALES PROPORTIONATELY ALONG ALL DIMENSIONS
 
 = Equal to Sign in Our normal Daily use Trigonometry simply evaluates and compares Length value (Scalar value) of two calculated data for given angles BUT in reality when we try to think the fact geometrically , then we see that Geometry can compare things with pure ruler and compass.If we think in this way of comparizations then we see that EQUALITY is not simple comparing of lengths values as scalar things
 
