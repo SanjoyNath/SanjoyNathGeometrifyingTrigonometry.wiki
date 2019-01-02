@@ -24,9 +24,12 @@ Another Example where the Division is also shown . Division is * operation with 
 
 ![compound_TrigonometricExpressions_Converted_into_GeometrifyingTrigonometry(C)QueryStringParseTreeSanjoyNath(C)_Type_2](https://qph.fs.quoracdn.net/main-qimg-9e7aad2159ca11136f0d2e0c1b749dd2)
 
-Every multiplication in Trigonometric expression convertsinto * operation when it comes to Geometrifying Trigonometry Domain. Geometrifying Trigonometry precisely says we can replace * operation with any of these 7 operations ∞ , ∞/ , ∞/\ , ∞/\/ , ∞\,∞\/,∞\/\ and after writing several conditions through Autocad programming Simulations
+Every multiplication in Trigonometric expression convertsinto * operation when it comes to Geometrifying Trigonometry Domain. Geometrifying Trigonometry precisely says we can replace * operation with any of these 7 operations ∞ , ∞ / ,       ∞ / \ , ∞ / \ / , ∞ \,∞ \ /,∞ \ / \ and after writing several conditions through Autocad programming Simulations
+
+
+
 ![The operations * in Geometrifying Trigonometry SanjoyNath(C)](https://qph.fs.quoracdn.net/main-qimg-1e6d4273c1244e31148b96189b2b95ac.webp)
-we have found that Sanjoy Nath(c) Conjecture that ∞ is independent , ∞/ has same effect as ∞ \ / \ , ∞\ has same effect as ∞ / \ / And ∞ / \ has same effect as ∞\/ So ultimately if we categorize the output configurations then we see there are 4 types of unique symmetric cases generated due to 7 different types of orientations or flips this gives insight that we can proceed with only these four conditions of * operation
+we have found that Sanjoy Nath(c) Conjecture that ∞ is independent , ∞ / has same effect as ∞ \ / \ , ∞ \ has same effect as ∞ / \ / And ∞ / \ has same effect as ∞ \ / So ultimately if we categorize the output configurations then we see there are 4 types of unique symmetric cases generated due to 7 different types of orientations or flips this gives insight that we can proceed with only these four conditions of * operation
 
 After doing extensive geometric simulations through Autocad programming , we have seen that Locked sets are defined as block of line segments where we will never scale these blocks with different proportions.If we have to scale these blocks , then we will do the scale_x=scale_y=Scale_z every time and we will never explode these locked sets
 
