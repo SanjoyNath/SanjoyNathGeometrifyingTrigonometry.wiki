@@ -26,13 +26,13 @@ Another Example where the Division is also shown . Division is * operation with 
 
 Every multiplication in Trigonometric expression convertsinto * operation when it comes to Geometrifying Trigonometry Domain. Geometrifying Trigonometry precisely says we can replace * operation with any of these 7 operations ∞ , ∞/ , ∞/\ , ∞/\/ , ∞\,∞\/,∞\/\ and after writing several conditions through Autocad programming Simulations
 ![The operations * in Geometrifying Trigonometry SanjoyNath(C)](https://qph.fs.quoracdn.net/main-qimg-1e6d4273c1244e31148b96189b2b95ac.webp)
-we have found that Sanjoy Nath(c) Conjecture that ∞ is independent , ∞/ has same effect as ∞\/\ , ∞\ has same effect as ∞/\/ And ∞/\ has same effect as ∞\/ So ultimately if we categorize the output configurations then we see there are 4 types of unique symmetric cases generated due to 7 different types of orientations or flips this gives insight that we can proceed with only these four conditions of * operation
+we have found that Sanjoy Nath(c) Conjecture that ∞ is independent , ∞/ has same effect as ∞ \ / \ , ∞\ has same effect as ∞ / \ / And ∞ / \ has same effect as ∞\/ So ultimately if we categorize the output configurations then we see there are 4 types of unique symmetric cases generated due to 7 different types of orientations or flips this gives insight that we can proceed with only these four conditions of * operation
 
 After doing extensive geometric simulations through Autocad programming , we have seen that Locked sets are defined as block of line segments where we will never scale these blocks with different proportions.If we have to scale these blocks , then we will do the scale_x=scale_y=Scale_z every time and we will never explode these locked sets
 
-We have seen that if Trigonometric expressions have + before that then doing ∞/ (Same as ∞\/\) gives better result and if - is there before the trigonometric expression then ∞\ (Same as ∞/\/) gives better results.
+We have seen that if Trigonometric expressions have + before that then doing ∞/ (Same as ∞ \ / \) gives better result and if - is there before the trigonometric expression then ∞\ (Same as ∞ / \ /) gives better results.
 
-We prefer ∞/ or ∞\ operations normally due to above reasons since these will give us unique outputs and unique inverses in closures of Line Segment space
+We prefer ∞ / or ∞ \ operations normally due to above reasons since these will give us unique outputs and unique inverses in closures of Line Segment space
 
 Now natural Question arise is "What is the definition of best result for * operations?" We clarify this with the concept that Suppose we have to do HP*HP then the better result of * is that which gives output line segment exactly overlaps on the line segment H (Since H is the first line segment of Geometrifying Trigonometry Duplets)
 
