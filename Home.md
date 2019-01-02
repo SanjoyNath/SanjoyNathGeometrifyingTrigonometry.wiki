@@ -6,11 +6,14 @@ GEOMETRIFYING TRIGONOMETRY IS ALGEBRA OVER LOCKED SET(FOR TRIGONOMETRY 2D IT IS 
 # Algebraic Structure of Geometrifying Trigonometry
 A RIGHT ANGLED TRIANGLE IS  (BY DEFINITION OF GEOMETRIFYING TRIGONOMETRY SANJOY NATH(C) ) THE SIMPLEST LOCKED SET OF LINE SEGMENTS(OTHER LINE SEGMENTS ARE DEFINABLE , OR ADDEBLE AS PER PROBLEMS SOLVING NEEDS)
 ![SIMPLEST LOCKED SET(PRE ARRANGED LINE SEGMENTS) IN GEOMETRIFYING TRIGONOMETRY SANJOY NATH(C)](https://qph.fs.quoracdn.net/main-qimg-8ebb90e3ea545c8d24a30909c0a74453)
+
+
+
 Before starting the Precised Definition of Geometrifying Trigonometry
 
 
 
-![Parse_tree_for_GeometrifyingTrigonometry_GTString_SanjoyNath(C)](https://qph.fs.quoracdn.net/main-qimg-a38dc6fedcc64f49e1822dd5e56736ea)
+![compound_TrigonometricExpressions_Converted_into_GeometrifyingTrigonometry(C)QueryStringParseTreeSanjoyNath(C)_Type_1](https://qph.fs.quoracdn.net/main-qimg-38f060b720966bd715124410860d3e9f)
 
 
 ![Visualizing the 3 dimensional Locked Set of Geometrifying Trigonometry](https://qph.fs.quoracdn.net/main-qimg-c098779784299dec72f2d3a32189e685.webp)
