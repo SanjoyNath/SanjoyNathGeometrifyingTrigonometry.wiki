@@ -37,6 +37,10 @@ We have seen that if Trigonometric expressions have + before that then doing ∞
 
 We prefer ∞ / or ∞ \ operations normally due to above reasons since these will give us unique outputs and unique inverses in closures of Line Segment space
 
+
+Trigonometry is treated as simple Algebra when we try to solve some equations to get some values which are simple scalars and these scalar answers are Trivial for practical geometric needs which causes dilemma for Geometric programmars who writes program for professional Engineering applications .So we try to preserve the Geometry and sometimes we try to inductively auto generate all possible pictures from the given Trigonometric expressions . This shows how ambiguous it becomes in terms of possible geometric outputs
+
+![SanjoyNath(C)GeometrifyingTrigonometry(C)GeometrificationOfTrigonometry(C)GeometrizationOfTrigonometricExpressions(C)](https://qph.fs.quoracdn.net/main-qimg-fb639d6a184f41fc30aa0908e8db5b07)
 Now natural Question arise is "What is the definition of best result for * operations?" We clarify this with the concept that Suppose we have to do HP*HP then the better result of * is that which gives output line segment exactly overlaps on the line segment H (Since H is the first line segment of Geometrifying Trigonometry Duplets)
 
 For every computable resolutions of any topic , we need to provide a good well defined Structure
