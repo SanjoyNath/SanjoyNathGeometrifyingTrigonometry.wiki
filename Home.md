@@ -9,6 +9,10 @@ A RIGHT ANGLED TRIANGLE IS  (BY DEFINITION OF GEOMETRIFYING TRIGONOMETRY SANJOY 
 
 
 
+FOR THE LISP ROUTINE ON THE AUTOCAD SOFTWARE YOU CAN GET THAT FROM CODEDING [CODEDING](https://forums.autodesk.com/t5/user/viewprofilepage/user-id/5680873)
+
+[https://forums.autodesk.com/t5/visual-lisp-autolisp-and-general/is-there-any-lisp-routine-to-align-a-particular-line-segment-of/m-p/8500826/highlight/false](https://forums.autodesk.com/t5/visual-lisp-autolisp-and-general/is-there-any-lisp-routine-to-align-a-particular-line-segment-of/m-p/8500826/highlight/false)
+
 Before starting the Precised Definition of Geometrifying Trigonometry
 
 
