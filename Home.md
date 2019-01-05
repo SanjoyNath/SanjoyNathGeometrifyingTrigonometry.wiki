@@ -52,6 +52,14 @@ Trigonometry is treated as simple Algebra when we try to solve some equations to
 ![SanjoyNath(C)GeometrifyingTrigonometry(C)GeometrificationOfTrigonometry(C)GeometrizationOfTrigonometricExpressions(C)](https://qph.fs.quoracdn.net/main-qimg-fb639d6a184f41fc30aa0908e8db5b07)
 Now natural Question arise is "What is the definition of best result for * operations?" We clarify this with the concept that Suppose we have to do HP*HP then the better result of * is that which gives output line segment exactly overlaps on the line segment H (Since H is the first line segment of Geometrifying Trigonometry Duplets)
 
+
+
+For Cubic Trigonometric Expressions example Cos Cubed theta there are 16 possible pictures
+
+![https://qph.fs.quoracdn.net/main-qimg-ec7efee1a08da9de186483b44d32e73a](https://qph.fs.quoracdn.net/main-qimg-ec7efee1a08da9de186483b44d32e73a)
+
+
+
 For every computable resolutions of any topic , we need to provide a good well defined Structure
 
 GT = { L , σ , D , Σ , * , . , +,-,x ,÷ , = , µ ,■ ,τ}
