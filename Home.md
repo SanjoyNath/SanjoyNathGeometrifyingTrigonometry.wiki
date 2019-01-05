@@ -13,6 +13,11 @@ FOR THE LISP ROUTINE ON THE AUTOCAD SOFTWARE YOU CAN GET THAT FROM CODEDING [COD
 
 [https://forums.autodesk.com/t5/visual-lisp-autolisp-and-general/is-there-any-lisp-routine-to-align-a-particular-line-segment-of/m-p/8500826/highlight/false](https://forums.autodesk.com/t5/visual-lisp-autolisp-and-general/is-there-any-lisp-routine-to-align-a-particular-line-segment-of/m-p/8500826/highlight/false)
 
+
+
+I have asked this at many places and no one answered this positively . So i think no one has seen these pictures ever.I think world has not seen these pictures ever before
+
+![SanjoyNath(C)GeometrifyingTrigonometry(C)WorldHasNeverSeenTheseBefore](https://qph.fs.quoracdn.net/main-qimg-15de381ed49b1bdf2f70226753e705d9)
 Before starting the Precised Definition of Geometrifying Trigonometry
 
 
