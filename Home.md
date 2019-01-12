@@ -12,11 +12,12 @@ A RIGHT ANGLED TRIANGLE IS  (BY DEFINITION OF GEOMETRIFYING TRIGONOMETRY SANJOY 
 
 ![GeometrifyingTrigonometry(C)SanjoyNath(C)ConvertingLockedSetsToOutlines](https://qph.fs.quoracdn.net/main-qimg-72f6e6c3a96fa47bf9070319f1f11d33)
 
-FOR THE LISP ROUTINE ON THE AUTOCAD SOFTWARE YOU CAN GET THAT FROM CODEDING [CodeDing]((https://forums.autodesk.com/t5/user/viewprofilepage/user-id/5680873))
+FOR THE LISP ROUTINE ON THE AUTOCAD SOFTWARE YOU CAN GET THAT FROM CODEDING of AUTODESK first draft where he understood the problem properly that Trigonometry is not only about Real numbers , so he read the theory of Geometrifying Trigonometry(C) and wrote lisp code considering it a line segment algebra as i have suggested him to do 
+ [CodeDing]((https://forums.autodesk.com/t5/user/viewprofilepage/user-id/5680873))
 
  and
 
- Debashis Bhunia has refined and re wrote the best options with PURE LOCKED SETsystem which is showing all possible details (Still enhancing)
+ Debashis Bhunia has completely re written the best options with PURE LOCKED SET  system which is showing all possible details (Still enhancing)
 [Debashis Bhunia Profile Page (Top now in Lisp Routines)](https://forums.autodesk.com/t5/user/viewprofilepage/user-id/5869979)
 
 
