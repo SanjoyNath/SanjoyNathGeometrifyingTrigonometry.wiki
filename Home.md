@@ -28,6 +28,9 @@ Before starting the Precised Definition of Geometrifying Trigonometry
 ![compound_TrigonometricExpressions_Converted_into_GeometrifyingTrigonometry(C)QueryStringParseTreeSanjoyNath(C)_Type_1](https://qph.fs.quoracdn.net/main-qimg-38f060b720966bd715124410860d3e9f)
 
 
+![SanjoyNath(C)GeometrifyingTrigonometry(C)AutomatedPictureProofMechanismForTrigonometryPWW(C)UniqueOutlineOfGeometrifyingTrigonometry(C)DetectionsAlgorithms(C)](https://forums.autodesk.com/t5/image/serverpage/image-id/589755iA79A0718095E5667/image-size/large?v=1.0&px=999)
+
+
 ![Visualizing the 3 dimensional Locked Set of Geometrifying Trigonometry](https://qph.fs.quoracdn.net/main-qimg-c098779784299dec72f2d3a32189e685.webp)
 While working on the more precised definition of Pivoting action of * operation for Geometrifying Trigonometry we have seen that ∞ (Pivoting with Aligning With Scale To Fit ) done between second HEP Arrangement(Locked Set) on superimposing with First HEP arrangement(Locked Set) need some more specific understanding. We have seen that there are 7 possible configurations can occur due to multiple usages of / and \ operation on second HEP arrangement(Locked Set) Is Sin(Θ) x Cos(Θ) equal Cos(Θ) x Sin(Θ) when interpreted or drawn geometrically?
 
