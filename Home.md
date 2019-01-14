@@ -146,3 +146,9 @@ From this example it is clear now that we are chosing Rotation operation intrins
 Now we want to explain the scalar multiplications in GT STRINGS .Here we have designed our scalar multiplication as BODMAS typr of OPERATOR PRECEDING MECHANISM .Strict working rule that we have followed here is that we will do all kind of scaling ( scalar x or ÷ from right side that is When all geometric operations and Affine transformations on Trigonometric expressions * operations like[[[whichever is best or all possible actions ∞ , ∞/ ,∞/\ , ... done]]] NEVER DO ANY SCALING OPERATION UNTIL THESE ACTIVITIES ARE DONE
 
 SIMILARLY , NEVER DO ANY + , - ACTIVITY UNTIL ALL SUB EXPRESSIONS (WITH BRACKETS , *) ARE DONE . WE HAVE TO KEEP IN OUR MIND THAT WE HAVE TO CONVERT ALL DENOMINATORS PART OF SUB PARTS OF WHOLE TRIGONOMETRIC EXPRESSIONS INTO NUMERATORS BY CHOOSING RIGHT LINE SEGMENT OR THROUGH REVERSING THE DOUPLETS OF GT STRINGS. THEN WE NEED TO COMPLETE ALL * TASKS(OPERATIONS) THEN ONLY WE CAN DO + - TASKS[OPERATIONS] GEOMETRICALLY OTHERWISE WE WILL DO WRONG INTERPRETATIONS OF GEOMETRY
+
+
+At this stage on 13.01.2019 we have almost made the Outlines with algorithms for unique nomenclatures for certain kind of Irregular shapes , and Debashis Bhunia wrote some programs , are failed in Autocad.
+Link is here
+
+[https://forums.autodesk.com/t5/visual-lisp-autolisp-and-general/geometrifying-trigonometry-narrays-scale-down-issue/td-p/8520336](Struggling with Low precission geometry)
