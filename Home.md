@@ -149,6 +149,10 @@ SIMILARLY , NEVER DO ANY + , - ACTIVITY UNTIL ALL SUB EXPRESSIONS (WITH BRACKETS
 
 
 At this stage on 13.01.2019 we have almost made the Outlines with algorithms for unique nomenclatures for certain kind of Irregular shapes , and Debashis Bhunia wrote some programs , are failed in Autocad.
+
+Picture is here
+
+![SanjoyNath(C)GeometrifyingTrigonometry(C)PictureOptions](https://qph.fs.quoracdn.net/main-qimg-f4b35047bed5707dc3d21ad6d380dce0)
 Link is here
 
 
