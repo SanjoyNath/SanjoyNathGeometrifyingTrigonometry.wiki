@@ -153,4 +153,5 @@ Link is here
 
 
 ![Issue is raised to professional Autodesk systems](https://forums.autodesk.com/t5/image/serverpage/image-id/590534iEE9F3644E89CE3CF/image-size/large?v=1.0&px=999)
-[https://forums.autodesk.com/t5/visual-lisp-autolisp-and-general/geometrifying-trigonometry-narrays-scale-down-issue/td-p/8520336](Struggling with Low precission geometry)
+
+[https://forums.autodesk.com/t5/visual-lisp-autolisp-and-general/geometrifying-trigonometry-narrays-scale-down-issue/td-p/8520336](Struggling with Low precission geometry](Handling in Autodesk Link)
