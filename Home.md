@@ -162,3 +162,13 @@ Link is here
 (https://forums.autodesk.com/t5/visual-lisp-autolisp-and-general/geometrifying-trigonometry-narrays-scale-down-issue/td-p/8520336)
 
 (Struggling with Low precision geometry](Handling in Autodesk Link)
+
+
+
+Now you can see that we have added the Stringology Options and different types of multiplications explained with pictures and the merged lines
+
+
+![SanjoyNath(C)GeometrifyingTrigonometry(C)GeometrificationOfTrigonometry(C)GeometricProofOfTrigonometry(C)merged_lines_demo_part_1.png](https://qph.fs.quoracdn.net/main-qimg-db96231fb812020c87251a24a8044b3b)
+
+
+![SanjoyNath(C)GeometrifyingTrigonometry(C)GeometrificationOfTrigonometry(C)GeometricProofOfTrigonometry(C)merged_lines_demo_part_2.png](https://qph.fs.quoracdn.net/main-qimg-84439b995ddc8c67ed35416da165ae6f)
