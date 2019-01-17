@@ -1,6 +1,7 @@
 We need to give Single Symbol for every types of Star Operations in Geometrifying Trigonometry(C)
 
-Crisp Symbols of x and ÷ defined as ∞ , ô , ö , ò for Four different arrangements
+Crisp Symbols of x and ÷ defined as 
+∞ , ô(Replaced with ó due to Database requirements ∞ / ) , ö(∞ / \  = ∞ \ / ), ò (∞ \)for Four different arrangements
 
 ![SanjoyNathGeometrifyingTrigonometry(C)AutomatedPictureProofOfTrigonometry(C)IrregularShapesNomenclatures(C)](https://qph.fs.quoracdn.net/main-qimg-cd3f709b58d9a3f54fc5e0c277ca3b14)
 So the Outlines forms like these as per These four types of * operations defined
