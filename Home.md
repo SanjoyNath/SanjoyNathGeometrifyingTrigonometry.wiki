@@ -3,6 +3,18 @@ We need to follow
 
 ![SanjoyNathClaimsWithGeometrifyingTrigonometry(C)WorldHasNeverSeenThesePicturesOfTrigonometryEverBeforeApril2017](https://qph.fs.quoracdn.net/main-qimg-fd95f85c154b5ec42f0b15ffaa6fdc4a)
 
+
+
+
+
+
+![SanjoyNath(C)GeometrifyingTrigonometry(C)ClaimsThereAreNoSuchPicturesShownForTrigonometryBefore2016](https://qph.fs.quoracdn.net/main-qimg-95d93f550cad20078275353b367ba333)
+
+
+
+
+
+
 ![SANJOY_NATH(C)GEOMETRIFYINGTRIGONOMETRY_ALGEBRAIC_STRUCTURES_STATEMENT](https://qph.fs.quoracdn.net/main-qimg-23c3ca57e6680c657c9fbff213130ec5)
 GEOMETRIFYING TRIGONOMETRY IS ALGEBRA OVER LOCKED SET(FOR TRIGONOMETRY 2D IT IS HEP ARRANGEMENT AS DEFINED)
 (https://geometrifyingtrigonometry.quora.com/Algebraic-Structure-of-Geometrifying-Trigonometry)
