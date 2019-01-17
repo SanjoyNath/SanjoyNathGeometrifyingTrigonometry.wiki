@@ -1,5 +1,8 @@
 Welcome to the GeometrifyingTrigonometry wiki!
 We need to follow
+
+![SanjoyNathClaimsWithGeometrifyingTrigonometry(C)WorldHasNeverSeenThesePicturesOfTrigonometryEverBeforeApril2017](https://qph.fs.quoracdn.net/main-qimg-fd95f85c154b5ec42f0b15ffaa6fdc4a)
+
 ![SANJOY_NATH(C)GEOMETRIFYINGTRIGONOMETRY_ALGEBRAIC_STRUCTURES_STATEMENT](https://qph.fs.quoracdn.net/main-qimg-23c3ca57e6680c657c9fbff213130ec5)
 GEOMETRIFYING TRIGONOMETRY IS ALGEBRA OVER LOCKED SET(FOR TRIGONOMETRY 2D IT IS HEP ARRANGEMENT AS DEFINED)
 (https://geometrifyingtrigonometry.quora.com/Algebraic-Structure-of-Geometrifying-Trigonometry)
