@@ -1,7 +1,8 @@
 
 
 
-
+Please look at the picture here
+![SanjoyNath(C)GeometrifyingTrigonometry(C)PermutationGroupsOfMultiplicationsOperations(C)in TrigonometryToGeometryPictureProofMechanisms(C)PWW16012019.png](https://qph.fs.quoracdn.net/main-qimg-8c0d156722bcc3f2e43d8a9555ae15b7)
 
 
 
