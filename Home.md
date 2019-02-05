@@ -4,6 +4,7 @@ We need to follow
 
 
 ![SanjoyNath(C)GeometrifyingTrigonometry(C)GeometrificationOfTrigonometry(C)GeometricProofOfTrigonometry(C)POLYGONNUMBERING(C)SETUPSOUTLINESDONE_PYTHAGORUSSanjoyNathCosPowerSpiral(C).png](https://qph.fs.quoracdn.net/main-qimg-30b8077c5770c9650e2b1e8e7772c28e)
+
 ![SanjoyNathClaimsWithGeometrifyingTrigonometry(C)WorldHasNeverSeenThesePicturesOfTrigonometryEverBeforeApril2017](https://qph.fs.quoracdn.net/main-qimg-fd95f85c154b5ec42f0b15ffaa6fdc4a)
 
 
