@@ -2,7 +2,8 @@ Welcome to the GeometrifyingTrigonometry wiki!
 We need to follow
 
 
-
+https://github.com/SanjoyNath/GeometrifyingTrigonometry/blob/master/SanjoyNath(C)GeometrifyingTrigonometry(C)GeometrificationOfTrigonometry(C)GeometricProofOfTrigonometry(C)POLYGONNUMBERING(C)SETUPSOUTLINESDONE_PYTHAGORUSSanjoyNathCosPowerSpiral(C)COT_Theta.png?raw=true
+![Sanjoy Nath Geometrifying Trigonometry Replaces imaginary number Sanjoy Nath's Spiral(C)](https://github.com/SanjoyNath/GeometrifyingTrigonometry/blob/master/SanjoyNath(C)GeometrifyingTrigonometry(C)GeometrificationOfTrigonometry(C)GeometricProofOfTrigonometry(C)POLYGONNUMBERING(C)SETUPSOUTLINESDONE_PYTHAGORUSSanjoyNathCosPowerSpiral(C)COT_Theta.png?raw=true)
 ![SanjoyNath(C)GeometrifyingTrigonometry(C)GeometrificationOfTrigonometry(C)GeometricProofOfTrigonometry(C)POLYGONNUMBERING(C)SETUPSOUTLINESDONE_PYTHAGORUSSanjoyNathCosPowerSpiral(C).png](https://qph.fs.quoracdn.net/main-qimg-30b8077c5770c9650e2b1e8e7772c28e)
 
 ![SanjoyNathClaimsWithGeometrifyingTrigonometry(C)WorldHasNeverSeenThesePicturesOfTrigonometryEverBeforeApril2017](https://qph.fs.quoracdn.net/main-qimg-fd95f85c154b5ec42f0b15ffaa6fdc4a)
