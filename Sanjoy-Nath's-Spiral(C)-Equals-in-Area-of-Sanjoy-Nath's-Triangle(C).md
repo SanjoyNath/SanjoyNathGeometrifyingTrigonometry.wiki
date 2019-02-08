@@ -5,7 +5,7 @@ Until complete CAD programming is done through AutoLisp and also in Oracle PL we
 
 [https://math.stackexchange.com/questions/3104746/why-is-number-4-so-much-important-in-all-trigonometric-series]
 
-(We can make whole Trigonometry as a Group Theoretic Analysis Systems)
+([We can make whole Trigonometry as a Group Theoretic Analysis Systems](https://math.stackexchange.com/questions/3104746/why-is-number-4-so-much-important-in-all-trigonometric-series))
 
 ![Sanjoy Nath's Spiral(C)](https://github.com/SanjoyNath/GeometrifyingTrigonometry/blob/master/SanjoyNath(C)GeometrifyingTrigonometry(C)GeometrificationOfTrigonometry(C)GeometricProofOfTrigonometry(C)POLYGONNUMBERING(C)SETUPSOUTLINESDONE_PYTHAGORUSSanjoyNathCosPowerSpiral(C)COT_Theta.png?raw=true)
 
