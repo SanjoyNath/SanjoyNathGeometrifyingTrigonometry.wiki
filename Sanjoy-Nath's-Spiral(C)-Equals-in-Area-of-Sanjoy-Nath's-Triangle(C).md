@@ -1,4 +1,4 @@
-
+eiπ+1=0 is the case where π itself contains a 4 in its expansion . The Semi circle forms due to imaginary number is a specific type of orientation as per Sanjoy Nath's Geometrifying Trigonometry(C). To validate other things , i need to cross verify series solutions in the CAD programming and Tekla Programming through algorithms. So i am concerned if i need to redefine or re present some terms of Trigonometric expressions in Pure Euclidean Geometric way.
 
 
 ![https://github.com/SanjoyNath/GeometrifyingTrigonometry/blob/master/SanjoyNath(C)GeometrifyingTrigonometry(C)GeometrificationOfTrigonometry(C)GeometricProofOfTrigonometry(C)POLYGONNUMBERING(C)SETUPSOUTLINESDONE_PYTHAGORUSSanjoyNathCosPowerSpiral(C).png](https://github.com/SanjoyNath/GeometrifyingTrigonometry/blob/master/SanjoyNath(C)GeometrifyingTrigonometry(C)GeometrificationOfTrigonometry(C)GeometricProofOfTrigonometry(C)POLYGONNUMBERING(C)SETUPSOUTLINESDONE_PYTHAGORUSSanjoyNathCosPowerSpiral(C).png)
