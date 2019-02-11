@@ -4,7 +4,8 @@ We need to show picture first
 
 
 
-We will show the Diverging and converging natures of the Expressions in Trigonometric powers through Autocad Programming of Sanjoy Nath's Geometrifying Trigonometry(C) definitions of + - x ÷    and also other well defined operations
+We will show the Diverging and converging natures of the Expressions in Trigonometric powers through Autocad Programming of Sanjoy Nath's Geometrifying Trigonometry(C) definitions of + - x ÷    and also other well defined operations                  
+
 ![checking]
 https://github.com/SanjoyNath/SanjoyNathGeometrifyingTrigonometry/blob/master/SUPPORT_OF_MY_STATEMENTS_REGARDING_COMPLEX_NUMBERS_DEFENDING_SANJOY_NATH(C)GEOMETRIFYINGTRIGONOMETRY(C)CHALLENGES_COMPLEX_NUMBERS((COS(%CE%98)%20%20%20%20+%20%20SIN(%CE%98))%20%5E%20%20n%20%20positive%20n%20Diverging%20GEOMETRIC%20INTERPRETATIONS.png?raw=true)
 
