@@ -12,6 +12,8 @@ https://github.com/SanjoyNath/SanjoyNathGeometrifyingTrigonometry/blob/master/SU
 
 
 
+![Converging Of the Locked Set](https://qph.fs.quoracdn.net/main-qimg-6544f169f85e9bc3cc0f43708e2562a6)
+
 ![Converging for n<0](https://github.com/SanjoyNath/SanjoyNathGeometrifyingTrigonometry/blob/master/SUPPORT_OF_MY_STATEMENTS_REGARDING_COMPLEX_NUMBERS_DEFENDING_SANJOY_NATH(C)GEOMETRIFYINGTRIGONOMETRY(C)CHALLENGES_COMPLEX_NUMBERS((COS(%CE%98)%20%20%20%20+%20%20SIN(%CE%98))%20%5E%20%20n%20%20%20Converging%20GEOMETRIC%20INTERPRETATIONS.png?raw=true)
 Sanjoy Nath's Spiral(C) due to Cos(Θ) powers
 ![Sanjoy Nath's Geometrifying Trigonometry(C) Sanjoy Nath's Spiral(C)](https://github.com/SanjoyNath/GeometrifyingTrigonometry/raw/master/SanjoyNath(C)GeometrifyingTrigonometry(C)GeometrificationOfTrigonometry(C)GeometricProofOfTrigonometry(C)POLYGONNUMBERING(C)SETUPSOUTLINESDONE_PYTHAGORUSSanjoyNathCosPowerSpiral(C)COT_Theta.png?raw=true)
