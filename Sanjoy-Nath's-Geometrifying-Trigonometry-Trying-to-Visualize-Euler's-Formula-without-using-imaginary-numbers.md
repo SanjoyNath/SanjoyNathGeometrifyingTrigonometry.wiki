@@ -5,7 +5,7 @@ We need to show picture first
 
 
 
-![Checking the pictures](https://github.com/SanjoyNath/SanjoyNathGeometrifyingTrigonometry/blob/master/SUPPORT_OF_MY_STATEMENTS_REGARDING_COMPLEX_NUMBERS_DEFENDING_SANJOY_NATH(C)GEOMETRIFYINGTRIGONOMETRY(C)CHALLENGES_COMPLEX_NUMBERS((COS(%CE%98)%20%20%20%20+%20%20SIN(%CE%98))%20%5E%20%20n%20%20positive%20n%20Diverging%20GEOMETRIC%20INTERPRETATIONS.png?raw=true)
+
 
 Sanjoy Nath's Spiral(C) due to Cos(Θ) powers
 ![Sanjoy Nath's Geometrifying Trigonometry(C) Sanjoy Nath's Spiral(C)](https://github.com/SanjoyNath/GeometrifyingTrigonometry/raw/master/SanjoyNath(C)GeometrifyingTrigonometry(C)GeometrificationOfTrigonometry(C)GeometricProofOfTrigonometry(C)POLYGONNUMBERING(C)SETUPSOUTLINESDONE_PYTHAGORUSSanjoyNathCosPowerSpiral(C)COT_Theta.png?raw=true)
