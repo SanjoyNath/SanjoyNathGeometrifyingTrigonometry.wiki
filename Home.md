@@ -1,6 +1,7 @@
 Welcome to the GeometrifyingTrigonometry wiki!
 We need to follow
-
+# https://github.com/SanjoyNath/SanjoyNathGeometrifyingTrigonometry/wiki/c-sharp-code-for-reference-to-gluer-relation-generator-GTSIMPLEX-Generator-well-tested-Simulator-code
+[REFERENCE TO GLUER OPEN SOURCE C SHARP](https://github.com/SanjoyNath/SanjoyNathGeometrifyingTrigonometry/wiki/c-sharp-code-for-reference-to-gluer-relation-generator-GTSIMPLEX-Generator-well-tested-Simulator-code)
 
 https://github.com/SanjoyNath/GeometrifyingTrigonometry/blob/master/SanjoyNath(C)GeometrifyingTrigonometry(C)GeometrificationOfTrigonometry(C)GeometricProofOfTrigonometry(C)POLYGONNUMBERING(C)SETUPSOUTLINESDONE_PYTHAGORUSSanjoyNathCosPowerSpiral(C)COT_Theta.png?raw=true
 ![Sanjoy Nath Geometrifying Trigonometry Replaces imaginary number Sanjoy Nath's Spiral(C)](https://github.com/SanjoyNath/GeometrifyingTrigonometry/blob/master/SanjoyNath(C)GeometrifyingTrigonometry(C)GeometrificationOfTrigonometry(C)GeometricProofOfTrigonometry(C)POLYGONNUMBERING(C)SETUPSOUTLINESDONE_PYTHAGORUSSanjoyNathCosPowerSpiral(C)COT_Theta.png?raw=true)
