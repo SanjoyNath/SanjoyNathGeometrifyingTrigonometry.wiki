@@ -3,6 +3,10 @@ We need to follow
 # https://github.com/SanjoyNath/SanjoyNathGeometrifyingTrigonometry/wiki/c-sharp-code-for-reference-to-gluer-relation-generator-GTSIMPLEX-Generator-well-tested-Simulator-code
 [REFERENCE TO GLUER OPEN SOURCE C SHARP](https://github.com/SanjoyNath/SanjoyNathGeometrifyingTrigonometry/wiki/c-sharp-code-for-reference-to-gluer-relation-generator-GTSIMPLEX-Generator-well-tested-Simulator-code)
 
+# https://github.com/SanjoyNath/SanjoyNathGeometrifyingTrigonometry/wiki/Open_Source_csharp_well_tested_GTSIMPLEX_GENERATOR_CLASS_SanjoyNath_GeometrifyingTrigonometry_All_Real_numbers_Art_triangles_All_Triangles_Are_Real_Numbers
+
+
+
 https://github.com/SanjoyNath/GeometrifyingTrigonometry/blob/master/SanjoyNath(C)GeometrifyingTrigonometry(C)GeometrificationOfTrigonometry(C)GeometricProofOfTrigonometry(C)POLYGONNUMBERING(C)SETUPSOUTLINESDONE_PYTHAGORUSSanjoyNathCosPowerSpiral(C)COT_Theta.png?raw=true
 ![Sanjoy Nath Geometrifying Trigonometry Replaces imaginary number Sanjoy Nath's Spiral(C)](https://github.com/SanjoyNath/GeometrifyingTrigonometry/blob/master/SanjoyNath(C)GeometrifyingTrigonometry(C)GeometrificationOfTrigonometry(C)GeometricProofOfTrigonometry(C)POLYGONNUMBERING(C)SETUPSOUTLINESDONE_PYTHAGORUSSanjoyNathCosPowerSpiral(C)COT_Theta.png?raw=true)
 ![SanjoyNath(C)GeometrifyingTrigonometry(C)GeometrificationOfTrigonometry(C)GeometricProofOfTrigonometry(C)POLYGONNUMBERING(C)SETUPSOUTLINESDONE_PYTHAGORUSSanjoyNathCosPowerSpiral(C).png](https://qph.fs.quoracdn.net/main-qimg-30b8077c5770c9650e2b1e8e7772c28e)
