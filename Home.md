@@ -1139,10 +1139,7 @@ To Write a c sharp program to trim the formula_string and dont allow any blank s
 Elaborating the situation in details
 suppose i have a infinite series in symbolic expression format where every terms have numerators and denominators (as symbolic expressions having several trigonometry expressions in compound expressions format. These each terms in the sequence(like infinite series terms) are represented in text symbolic syntax as excel formula with ... at end. Every terms in the sequences have numerators and denominators separated with "/" symbols. Every terms start with a "(" symbol and ends with ")" symbol. The numerators are also started with "(" and ends with ")" symbols , Denominators are also started with "(" and ends with ")" symbols. there are several - and + and * terms in numerator and also in denominators....Write a c sharp program(Lexer to identify and tokenize) to identify exact numerators and exact denominators in the long string (we assume the formula string is well formed)
 To write a c sharp programs strictly search for the patterns ")/(" and find the left side balancing "(" which fits best upto ")/" and also find the right side balancing bracker ")" which balances "/(" in the formula string. I need the reports for all such numerators and denominators.I dont prefer reges to do this.I prefer character wise iterative searches only for this.
-ChatGPT
 If you prefer to perform character-wise iterative searches instead of using regex for extracting numerators and denominators based on the pattern ")/(" in the formula string, you can implement a solution that scans the string and identifies these patterns. Below is a C# implementation that accomplishes this:
-csharp
-Copy code
 using System;
 using System.Collections.Generic;
 public class FormulaProcessor
